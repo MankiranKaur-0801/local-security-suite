@@ -1,0 +1,5 @@
+admin
+login
+secret_backup
+uploads
+configuration
